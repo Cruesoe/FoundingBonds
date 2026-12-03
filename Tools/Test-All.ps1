@@ -1,4 +1,4 @@
-# Checks run by Deploy-Mod before deploying: the Harmony patch smoke test against the installed 1.7 game.
+# Harmony patch smoke test against the installed 1.7 game.
 param([string]$RimWorldRoot = 'C:\Program Files (x86)\Steam\steamapps\common\RimWorld')
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
