@@ -13,3 +13,6 @@ Build the colony around the couple you created, without their story ending befor
 
 [h2]Compatibility[/h2]
 Safe to add to an existing save. Founding marriages are only found when a new game starts, so in an existing save use the Dev Mode action [b]Restore founding marriage[/b] to protect, or restore, one chosen marriage. It also repairs a founding marriage that was divorced or left broken.
+
+[h2]Discord[/h2]
+Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
